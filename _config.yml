@@ -1,0 +1,9 @@
+# Dev files, not part of the site. Dotfiles and _files are already skipped by Jekyll.
+exclude:
+  - package.json
+  - package-lock.json
+  - test/
+  - node_modules/
+  - Gemfile
+  - Gemfile.lock
+  - vendor/

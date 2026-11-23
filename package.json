@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "html-validate index.html",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "html-validate": "^11.21.1",
+    "puppeteer-core": "^25.18.1"
+  }
+}
